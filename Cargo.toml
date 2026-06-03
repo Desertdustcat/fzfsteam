@@ -1,0 +1,8 @@
+[package]
+edition = "2024"
+name = "fzfsteam"
+version = "0.1.0"
+
+[dependencies]
+reqwest = {version = "0.13", features = ["json"]}
+tokio = {version = "1", features = ["full"]}
